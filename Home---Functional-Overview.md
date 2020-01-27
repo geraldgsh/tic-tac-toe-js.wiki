@@ -43,12 +43,17 @@ init
 ## functions
 
 getWinner
+
 handleTurn
+
 init
-render
+
+renderScore
 
 1. Once player's selection hits one of the elements in winningCombinations, declare winner
 
 2. Switch turns between 'X' and 'O'.
 
 3. Render squares?
+
+4. Display player name, score and wins
