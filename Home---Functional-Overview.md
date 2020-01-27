@@ -1,7 +1,5 @@
 Welcome to the tic-tac-toe-js wiki!
 
-# Functional Overview
-
 ## Constants (arrays)
 
 winningCombinations
