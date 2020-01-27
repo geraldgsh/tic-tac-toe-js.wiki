@@ -30,7 +30,7 @@ squares
 
 1. Cached? References? huh?
 
-/*----- event listeners -----*/
+## eventlisteners
 
 handleTurn
 
@@ -40,7 +40,7 @@ init
 
 2. Clear/reset gameboard
 
-/*----- functions -----*/
+## functions
 
 getWinner
 handleTurn
