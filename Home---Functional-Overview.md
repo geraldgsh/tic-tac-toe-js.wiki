@@ -7,7 +7,9 @@ winningCombinations
 /*----- app's state (variables) -----*/
 
 gameBoard
+
 turn
+
 win
 
 /*----- cached element references -----*/
