@@ -1,6 +1,6 @@
 Welcome to the tic-tac-toe-js wiki!
 
-### Constants (arrays)
+## Constants (arrays)
 
 winningCombinations
 
