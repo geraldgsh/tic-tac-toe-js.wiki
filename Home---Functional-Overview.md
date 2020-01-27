@@ -3,6 +3,7 @@ Welcome to the tic-tac-toe-js wiki!
 /*----- constants -----*/
 
 winningCombinations
+blankBoard
 
 /*----- app's state (variables) -----*/
 
