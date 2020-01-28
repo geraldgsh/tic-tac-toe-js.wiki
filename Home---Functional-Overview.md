@@ -57,3 +57,23 @@ renderScore
 3. Render squares?
 
 4. Display player name, score and wins
+
+
+
+
+
+
+clearGameBoard, set board to blank
+
+playerAssignments, takes the players names and assign it respectively,
+as well as the marks
+
+clearScoreBoard, set score board to blank
+
+checkMove, check for a valid move and store it in the blank array
+
+checkWin, check if any of the winning combinations has been already played
+	- announceWinner, a function that displays the winner name
+	- checkDraw, a function that checks and displays draw messages
+
+newGame, a function that sets everything to blank (player names, scores, marks...)
