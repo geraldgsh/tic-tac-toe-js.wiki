@@ -58,20 +58,20 @@ renderScore
 
 4. Display player name, score and wins
 
-
+```bash
 ├── gameBoard
 |   ├── blankBoard
 |   ├── winningCombinations
 |   └── clearGameBoard
-
+|
 ├── gamePlay
 |   ├── newGame
 |   ├── playerAssignments
 |   ├── checkMove
 |   └── checkWin
 |       ├── announceWinner
-        └── checkDraw
-
+|       └── checkDraw
+```
 clearGameBoard, set board to blank
 
 playerAssignments, takes the players names and assign it respectively,
