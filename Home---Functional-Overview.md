@@ -59,9 +59,18 @@ renderScore
 4. Display player name, score and wins
 
 
+├── gameBoard
+|   ├── blankBoard
+|   ├── winningCombinations
+|   └── clearGameBoard
 
-
-
+├── gamePlay
+|   ├── newGame
+|   ├── playerAssignments
+|   ├── checkMove
+|   └── checkWin
+|       ├── announceWinner
+        └── checkDraw
 
 clearGameBoard, set board to blank
 
@@ -77,3 +86,8 @@ checkWin, check if any of the winning combinations has been already played
 	- checkDraw, a function that checks and displays draw messages
 
 newGame, a function that sets everything to blank (player names, scores, marks...)
+
+
+
+
+
