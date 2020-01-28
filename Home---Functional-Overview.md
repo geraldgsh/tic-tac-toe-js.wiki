@@ -72,10 +72,21 @@ renderScore
 |       ├── announceWinner
 |       └── checkDraw
 ```
+
+```bash
+newGame, a function that sets everything to blank (player names, scores, marks...)
+|   ├── Clear HTML elements (i.e. names, symbol, wins)
+|   |   [Source](https://gomakethings.com/removing-an-element-from-the-dom-with-vanilla-js/)
+|   ├── Clear board with blankBoard.
+
+playerAssignments, takes the players names and assign it respectively, as well as the marks
+|   ├── Clear HTML elements (i.e. names, symbol, wins)
+
+```
+
 clearGameBoard, set board to blank
 
-playerAssignments, takes the players names and assign it respectively,
-as well as the marks
+
 
 clearScoreBoard, set score board to blank
 
@@ -85,7 +96,7 @@ checkWin, check if any of the winning combinations has been already played
 	- announceWinner, a function that displays the winner name
 	- checkDraw, a function that checks and displays draw messages
 
-newGame, a function that sets everything to blank (player names, scores, marks...)
+
 
 
 
