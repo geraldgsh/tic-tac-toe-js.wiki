@@ -1,3 +1,6 @@
+## Logic Flow
+
+![](https://github.com/geraldgsh/tic-tac-toe-js/blob/feature/img/Flowchart.jpg?raw=true)
 
 ## Constants (arrays)
 
