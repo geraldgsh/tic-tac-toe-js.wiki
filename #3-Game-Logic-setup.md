@@ -20,10 +20,10 @@ const gameEngine = (() => {
 ```
 
 gameEngine module will host functions that controls game logic.
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
 ## 2. Player creation setup
 
 ```javascript
@@ -46,11 +46,11 @@ When game starts, users will be asked to input name that will be stored in playe
 4. playArr: [] for no selections
 
 Number of turns(numPlays) will be defaulted to 0 while current player(currPlayer) is default to player1.
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
-## 2. Scoreboard setup
+## 3. Scoreboard setup
 ```javascript
 const gameEngine = (() => {
 .
@@ -117,11 +117,11 @@ const gameEngine = (() => {
 ```
 
 Followed by checkName functions to ensure that names are inputted before app reveals the playGrid.
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
-## 3. start()
+## 4. start()
 
 ```javascript
 const gameEngine = (() => {
@@ -146,31 +146,11 @@ const gameEngine = (() => {
 ```
 
 Where start button is pushed function above is called. It initializes the grid to be playable by new players.
+<br>
+<br>
+<br>
 
-```javascript
-const gameEngine = (() => {
-.
-.
-  const start = () => {
-    document.querySelector('.game-restart').style.display = 'inline-block';
-    document.querySelector('.endGameButton').style.display = 'inline-block';
-    const sq = document.getElementById('squares');
-    newPlayer(player1);
-    newPlayer(player2);
-    if (checkNames(player1.name, player2.name)) {
-      sq.style.display = 'grid';
-    }
-    scoreboard();
-  };
-.
-.
-})();
-```
-
-<br>
-<br>
-<br>
-## 4. changePlayers()
+## 5. changePlayers()
 ```javascript
 const gameEngine = (() => {
 .
@@ -188,11 +168,11 @@ const gameEngine = (() => {
 ```
 
 changePlayers is invoked each time player makes a grid selection. It switched current player between player1 and player2 and announces player's turn
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
-## 5. clearBoard()
+## 6. clearBoard()
 ```javascript
 const gameEngine = (() => {
 .
@@ -215,11 +195,11 @@ const gameEngine = (() => {
 ```
 
 When clearBoard i called, turns are initialized to 0. gridBoard array becomes empty. Player's properties are updated accept for playArr. Cells are cleaned out for next round. scoreBoard() and changePlayers() are called.
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
-## 6.checkWinner(), checkPlay() & endGame
+## 7.checkWinner(), checkPlay() & endGame
 ```javascript
 const gameEngine = (() => {
 .
@@ -245,9 +225,9 @@ The <strong>includes()</strong> method determines whether an array includes a ce
 In summary, regards of the elements order the function above matches for numbers in subarray of winnigCombination that is out of order and has other non matching numbers. 
 
 References [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some), [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some), [here](The every() method tests whether all elements in the array pass the test implemented by the provided function. It returns a Boolean value.) and [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes).
+<br>
+<br>
 
-<br>
-<br>
 ```javascript
 const gameEngine = (() => {
 .
@@ -283,9 +263,9 @@ const checkPlay = (cells, cellNum) => {
 ```
 
 Takes in player grid selections as array indices seperately from front end. Calls checkWinner to check for "winningCombinations". If winner is found, modal appears announcing which player won. Calls "scoreBoard" and "newrRound()". Otherwise "changePlayers()", increment player's turn and check for draw.
+<br>
+<br>
 
-<br>
-<br>
 ```javascript
 const gameEngine = (() => {
 .
@@ -300,11 +280,11 @@ const gameEngine = (() => {
 ``` 
 
 "endGame()" resets player's turn and calls setWinner() to display who is the winner.
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
-## 7. newRound()
+## 8. newRound()
 ```javascript
 const gameEngine = (() => {
 .
@@ -327,11 +307,11 @@ const gameEngine = (() => {
 ``` 
 
 "newRound()" increments winners wins, reinitializes gridBoard, "changePlayers" and calls "scoreBoard".
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
-## 8. eventListeners
+## 9. eventListeners
 ```javascript
 const gameEngine = (() => {
 .
@@ -348,9 +328,9 @@ const gameEngine = (() => {
 ```
 
 Accepts player's grid input as X or O.
+<br>
+<br>
 
-<br>
-<br>
 ```javascript
 const gameEngine = (() => {
 .
