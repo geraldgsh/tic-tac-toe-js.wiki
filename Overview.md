@@ -27,13 +27,6 @@ playerGenerator factory function
 
 3. Win state
 
-
-## cached element references
-
-squares
-
-1. Cached? References? huh?
-
 ## eventlisteners(buttons)
 
 1. Restart Game- newRound()
