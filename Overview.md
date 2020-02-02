@@ -34,12 +34,11 @@ squares
 
 1. Cached? References? huh?
 
-## eventlisteners
+## eventlisteners(buttons)
 
-
-Restart Game- newRound()
-startButton - reveal empty grid
-endGameButton - reload()
+1. Restart Game- newRound()
+2. startButton - reveal empty grid
+3. endGameButton - reload()
 
 
 ## functions
