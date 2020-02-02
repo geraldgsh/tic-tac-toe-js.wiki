@@ -11,7 +11,7 @@ blankBoard
 1. winningCombinations array for getWinner function to access to check for winning combination
 2. Blank board consisting of empty array for reset function to end and restart game.
 
-## app's state (variables)
+## App's state (variables)
 
 GridBoard
 
@@ -27,14 +27,14 @@ playerGenerator factory function
 
 3. Win state
 
-## eventlisteners(buttons)
+## Eventlisteners(buttons)
 
 1. Restart Game- newRound()
 2. startButton - reveal empty grid
 3. endGameButton - reload()
 
 
-## functions
+## Functions
 
 1. Once player's selection hits one of the elements in winningCombinations, declare winner
 
