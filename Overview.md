@@ -69,3 +69,16 @@ playerGenerator factory function
 |       ├── clearBoard()
 |       └── changePlayers()
 ```
+
+## App structure
+
+The game will have 3 parts;
+
+1. playBoard() module
+* Stores playGrid and winninngCombinations array for gameEngine() to access.
+
+2. playerGenerator Factory function
+* Stores player properties (i.e. name, mark, number of wins, current grid selection)
+
+3. gameEngine() module
+* Host several function that works collectively as game logic. Functions will access arrays in playBoard() module
