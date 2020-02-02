@@ -1,4 +1,3 @@
-Welcome to the tic-tac-toe-js wiki!
 
 ## Constants (arrays)
 
@@ -7,21 +6,23 @@ winningCombinations
 blankBoard
 
 1. winningCombinations array for getWinner function to access to check for winning combination
-2. blankBoard array for reset function to end and restart game.
+2. Blank board consisting of empty array for reset function to end and restart game.
 
 ## app's state (variables)
 
-gameBoard
+GridBoard
 
-turn
+Turns
 
-win
+Wins
+
+playerGenerator factory function
 
 1. Stores players cell sellections
 
 2. Store("remember") which player's turn
 
-3. Win state?
+3. Win state
 
 
 ## cached element references
@@ -32,23 +33,13 @@ squares
 
 ## eventlisteners
 
-handleTurn
 
-init
+Restart Game- newRound()
+startButton - reveal empty grid
+endGameButton - reload()
 
-1. Switch player's turn after previous player made selection
-
-2. Clear/reset gameboard
 
 ## functions
-
-getWinner
-
-handleTurn
-
-init
-
-renderScore
 
 1. Once player's selection hits one of the elements in winningCombinations, declare winner
 
@@ -60,51 +51,26 @@ renderScore
 
 ```bash
 ├── playBoard()
-|   ├── gridBoard()
-|   ├── winningCombination()
+|   ├── gridBoard
+|   ├── winningCombination
 |
 ├── gameEngine()
 |   ├── scoreboard()
 |   ├── newPlayer()
 |   ├── checkNames()
 |   ├── start()
+|       └── scoreBoard()
+|   ├── changePlayers()
 |   ├── clearBoard()
+|       ├── scoreBoard()
+|       └── changePlayers()
 |   ├── checkWinner()
 |   ├── endGame()
 |   ├── newRound()
+|       ├── scoreBoard()
+|       └── changePlayers()
 |   ├── checkPlay()
-
-|   └── checkWin()
-|       ├── announceWinner()
-|       └── checkDraw()
+|       ├── newRound()
+|       ├── clearBoard()
+|       └── changePlayers()
 ```
-
-```bash
-newGame, a function that sets everything to blank (player names, scores, marks...)
-|   ├── Clear HTML elements (i.e. names, symbol, wins)
-|   |   [Source](https://gomakethings.com/removing-an-element-from-the-dom-with-vanilla-js/)
-|   ├── Clear board with blankBoard.
-
-playerAssignments, takes the players names and assign it respectively, as well as the marks
-|   ├── Clear HTML elements (i.e. names, symbol, wins)
-
-```
-
-clearGameBoard, set board to blank
-
-
-
-clearScoreBoard, set score board to blank
-
-checkMove, check for a valid move and store it in the blank array
-
-checkWin, check if any of the winning combinations has been already played
-	- announceWinner, a function that displays the winner name
-	- checkDraw, a function that checks and displays draw messages
-
-
-
-
-
-
-
